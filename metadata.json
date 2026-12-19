@@ -1,0 +1,6 @@
+{
+  "name": "My Little Pond",
+  "description": "A cozy pond drop-and-merge puzzle game where frog eggs grow through tadpole stages into adult frogs among floating lily pads. Collect dragonflies to unlock tools and pond scenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
